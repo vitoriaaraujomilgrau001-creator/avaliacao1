@@ -1,0 +1,79 @@
+# hello
+import java.util.Scanner;
+
+public class SistemaEscolar {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        double[] notas = new double[8]; // Array para armazenar 8 notas
+        double mediaFinal;
+
+        // Entrada das notas
+        for (int i = 0; i < 8; i++) {
+            System.out.print("Digite a nota do " + (i + 1) + "º bimestre: ");
+            notas[i] = sc.nextDouble();
+        }
+
+        // Cálculo das médias bimestrais (já temos as notas)
+        double media1Bim = notas[0];
+        double media2Bim = notas[1];
+        double media3Bim = notas[2];
+        double media4Bim = notas[3];
+        double media5Bim = notas[4];
+        double media6Bim = notas[5];
+        double media7Bim = notas[6];
+        double media8Bim = notas[7];
+
+        // Cálculo das médias semestrais
+        double media1Sem = (media1Bim + media2Bim) / 2;
+        double media2Sem = (media3Bim + media4Bim) / 2;
+        double media3Sem = (media5Bim + media6Bim) / 2;
+        double media4Sem = (media7Bim + media8Bim) / 2;
+
+        // Cálculo da média final
+        mediaFinal = (media1Sem + media2Sem + media3Sem + media4Sem) / 4;
+
+        // Exibição dos resultados
+        System.out.println("\n----------------------");
+        System.out.println("1º Bimestre: " + media1Bim);
+        System.out.println("2º Bimestre: " + media2Bim);
+        System.out.println("1º Semestre: " + media1Sem);
+        System.out.println("----------------------");
+        System.out.println("3º Bimestre: " + media3Bim);
+        System.out.println("4º Bimestre: " + media4Bim);
+        System.out.println("2º Semestre: " + media2Sem);
+        System.out.println("----------------------");
+        System.out.println("5º Bimestre: " + media5Bim);
+        System.out.println("6º Bimestre: " + media6Bim);
+        System.out.println("3º Semestre: " + media3Sem);
+        System.out.println("----------------------");
+        System.out.println("7º Bimestre: " + media7Bim);
+        System.out.println("8º Bimestre: " + media8Bim);
+        System.out.println("4º Semestre: " + media4Sem);
+        System.out.println("----------------------");
+        System.out.println("Média Final: " + mediaFinal);
+
+        sc.close();
+    }
+}
+import java.util.Scanner;
+
+public class ConversaoTemperatura {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        // Entrada da temperatura em Celsius
+        System.out.print("Digite a temperatura em Celsius (°C): ");
+        double celsius = sc.nextDouble();
+
+        // Conversão para Fahrenheit e Kelvin
+        double fahrenheit = (celsius * 9/5) + 32;
+        double kelvin = celsius + 273.15;
+
+        // Exibição dos resultados
+        System.out.println("\nTemperatura em Celsius: " + celsius + " °C");
+        System.out.println("Temperatura em Fahrenheit: " + fahrenheit + " °F");
+        System.out.println("Temperatura em Kelvin: " + kelvin + " K");
+
+        sc.close();
+    }
+}
